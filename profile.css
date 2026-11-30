@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #db9d9d;
+    text-align: center;
+    align-items: center;
+}
+
+/* Header */
+
+header {
+    background-color: #458dc1;
+    padding: 10px;
+    text-transform:uppercase;
+    color: antiquewhite;
+}
+
+/* Navigation */
+
+nav {
+    background-color: rgb(104, 91, 91);
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Sections */
+
+section {
+    padding: 15px;
+}
+
+h2 {
+    color: #123456;
+}
+
+/* Footer */
+
+footer {
+    background-color: rgb(126, 126, 192);
+    color: rgb(49, 32, 32);
+    padding: 15px;
+}
+
+/* Animation */
+
+section {
+    animation: fade 1s;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+
